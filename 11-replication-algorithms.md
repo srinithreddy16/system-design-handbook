@@ -121,7 +121,8 @@ flowchart LR
         l2["Leader 2"] --> f2a["Follower"]
         l2 --> f2b["Follower"]
     end
-    l1 <-->|"replicate writes"| l2
+    l1 -->|"replicate writes"| l2
+    l2 -->|"replicate writes"| l1
 ```
 
 - A failed leader does not stop writes. Another data center still has a leader.

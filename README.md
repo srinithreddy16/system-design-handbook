@@ -5,27 +5,22 @@ flowchart LR
     title["System Design Series"]
 
     subgraph foundations["1 - Foundations"]
-        direction LR
-        what["What is System Design"] --> components["Components"] --> intensive["Data vs Compute Intensive"] --> requirements["Functional & Non-Functional"]
+        what["What is System Design"] --> components["Components"] --> intensive["Data vs Compute Intensive"] --> requirements["Functional and Non-Functional"]
     end
 
     subgraph communication["2 - Communication"]
-        direction LR
         dns["DNS"] --> apis["APIs"] --> rest["REST in Detail"]
     end
 
     subgraph data["3 - Data Layer"]
-        direction LR
         sql["SQL"] --> nosql["NoSQL"] --> cache["Cache"]
     end
 
-    subgraph scaling["4 - Scaling & Distribution"]
-        direction LR
+    subgraph scaling["4 - Scaling and Distribution"]
         loadBalancer["Load Balancer"] --> replication["Replication"] --> partitioning["Partitioning"] --> cap["CAP Theorem"]
     end
 
-    subgraph reliability["5 - Reliability & Operations"]
-        direction LR
+    subgraph reliability["5 - Reliability and Operations"]
         queue["Message Queue"] --> fault["Fault Tolerance"] --> monitoring["Monitoring"]
     end
 
